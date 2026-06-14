@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova Quiz App</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="main">
+    <h1 class="text-center">Onboarding Quiz</h1>
+    <div class="welcome-message flex">
+        <p class="text-center">We’re excited to have you on board. This onboarding quiz is designed to help you get familiar with who we are, how we work, and the tools and values that drive our success.
+                The quiz isn’t about perfection—it’s about learning. Take your time, answer honestly, and use this as an opportunity to reinforce key information that will support you in your new role.
+                Let’s get started and take your first step in building something innovative together at TechNova Solutions.
+        </p>
+        <p class="text-center">
+            Good luck!      
+        </p>
+        <button class="btn" onclick="startquiz()">Start the Quiz</button>
+    </div>
+
+    <!-- Display Questions -->
+    <div id="question-section" class="questions-section hidden">
+        <nav class="quiz-nav">
+            <ul class="quiz-ul">
+                <li id="time" class="quiz-li">
+                    Time: 00:00:00
+                </li>
+                <li id="attempt" class="quiz-li">
+                    Attempted: 0/5
+                </li>
+                <li id="correct" class="quiz-li">
+                    Correct: 0
+                </li>
+                <li id="wrong" class="quiz-li">
+                    Wrong: 0
+                </li>
+            </ul>
+        </nav>
+
+        <p id="question" class="question text-center">Q.&#41; What is this?</p>
+        <div class="options">
+            <button class="option base" id="one" onclick="select(1)">Something</button>
+            <button class="option base" id="two" onclick="select(2)">Something</button>
+            <button class="option base" id="three" onclick="select(3)">Something</button>
+            <button class="option base" id="four" onclick="select(4)">Something</button>
+        </div>
+        <button id="submit" class="btn submit" onclick="submitAnswer()" >Submit</button>
+
+        <p class="text-center" id="message"> Correct! This is something something</p>
+
+    </div>
+
+    <div id="results" class="results hidden">
+        <h2 class="text-center">Results</h2>
+        <p class="text-center" id="result-text">Your Score is <b>50%</b> You could do better!</p>
+        <p class="text-center" id="time-taken-text">Time Taken: 00:00:00</p>
+        <button class="btn" onclick="home()">Go to Home</button>
+    </div>
+    </div>
+</body>
+</html>

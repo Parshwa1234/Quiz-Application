@@ -1,0 +1,201 @@
+
+:root {
+    --bg-page: #f3f4f6;
+    --bg-card: #ffffff;
+    --border: #d1d5db;
+
+    --primary: #1d4ed8;
+    --primary-soft: #e0e7ff;
+
+    --success: #16a34a;
+    --danger: #dc2626;
+
+    --text-main: #111827;
+    --text-muted: #6b7280;
+
+    --radius: 14px;
+    --space: 16px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+
+body {
+    min-height: 100vh;
+    background: var(--bg-page);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-main);
+    background:
+        linear-gradient(
+            135deg,
+            rgb(246, 199, 255),
+            rgb(182, 196, 255)
+        );
+
+}
+
+.main,
+.questions-section,
+.results {
+    width: 100%;
+    max-width: 720px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.12),
+        0 0 0 1px rgba(255, 255, 255, 0.6);
+}
+
+/* =========================
+   UTILITIES
+========================= */
+.hidden {
+    display: none;
+}
+
+.flex {
+    display: flex;
+}
+
+.text-center {
+    text-align: center;
+}
+
+
+h1 {
+    font-size: 1.9rem;
+    margin-bottom: 12px;
+}
+
+h2 {
+    font-size: 1.6rem;
+    margin-bottom: 12px;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text-main);
+}
+
+
+.welcome-message {
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+}
+
+.btn {
+    padding: 12px 20px;
+    font-size: 1rem;
+    background: var(--primary);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #1e40af;
+}
+
+.submit {
+    margin-top: 8px;
+}
+
+
+.questions-section {
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.quiz-nav {
+    background: var(--primary-soft);
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.quiz-ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.quiz-li {
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.question {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.option {
+    padding: 14px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: #f9fafb;
+    text-align: left;
+    cursor: pointer;
+}
+
+.base {
+    background: #f9fafb;
+}
+
+.highlight {
+    background: var(--primary-soft);
+    border-color: var(--primary);
+}
+
+.correct_option {
+    background: #dcfce7;
+    border-color: var(--success);
+    color: #065f46;
+}
+
+.wrong_option {
+    background: #fee2e2;
+    border-color: var(--danger);
+    color: #7f1d1d;
+}
+
+#message {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    min-height: 1.2em;
+}
+
+.results {
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+}
+
+@media (max-width: 640px) {
+    .quiz-ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
